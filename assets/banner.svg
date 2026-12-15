@@ -1,0 +1,61 @@
+<svg width="900" height="240" viewBox="0 0 900 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d0b1a"/>
+      <stop offset="50%" stop-color="#191333"/>
+      <stop offset="100%" stop-color="#271947"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="240" rx="16" fill="url(#bg)"/>
+  <rect x="1" y="1" width="898" height="238" rx="15" stroke="#4c1d95" stroke-opacity="0.6" stroke-width="1.5"/>
+
+  <!-- Subtle stars -->
+  <circle cx="90" cy="45" r="1.5" fill="#e9d5ff" opacity="0.6"/>
+  <circle cx="180" cy="70" r="1" fill="#c084fc" opacity="0.5"/>
+  <circle cx="720" cy="50" r="1.5" fill="#e9d5ff" opacity="0.7"/>
+  <circle cx="810" cy="95" r="1.2" fill="#38bdf8" opacity="0.5"/>
+  <circle cx="640" cy="35" r="1" fill="#f3e8ff" opacity="0.6"/>
+  <circle cx="260" cy="32" r="1.2" fill="#38bdf8" opacity="0.4"/>
+
+  <!-- Moon -->
+  <circle cx="795" cy="60" r="24" fill="#c084fc" opacity="0.18"/>
+  <circle cx="795" cy="60" r="18" fill="#e9d5ff" opacity="0.85"/>
+  <circle cx="803" cy="55" r="15" fill="#1d1438"/>
+
+  <!-- Cityscape silhouette -->
+  <path d="M0 240 L0 195 L35 195 L35 170 L65 170 L65 205 L95 205 L95 160 L130 160 L130 190 L170 190 L170 150 L210 150 L210 200 L260 200 L260 175 L300 175 L300 205 L360 205 L360 185 L410 185 L410 210 L490 210 L490 180 L540 180 L540 205 L600 205 L600 165 L645 165 L645 195 L695 195 L695 155 L740 155 L740 190 L790 190 L790 165 L840 165 L840 195 L900 195 L900 240 Z" fill="#090714" opacity="0.75"/>
+
+  <!-- Code prompt -->
+  <text x="450" y="54" text-anchor="middle" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1">&gt; hello_world();</text>
+
+  <!-- Main Name -->
+  <text x="450" y="96" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="36" font-weight="800" letter-spacing="3">AGUNG</text>
+  <rect x="330" y="108" width="240" height="2" rx="1" fill="url(#accent)" opacity="0.8"/>
+
+  <!-- Subtitle -->
+  <text x="450" y="132" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="500" letter-spacing="2">FULL-STACK DEVELOPER  •  WEB &amp; DESKTOP SYSTEMS</text>
+
+  <!-- Pills -->
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">
+    <rect x="175" y="152" width="125" height="26" rx="13" fill="#1e1b4b" stroke="#6d28d9" stroke-width="1"/>
+    <text x="237" y="169" text-anchor="middle">PHP &amp; Laravel</text>
+
+    <rect x="312" y="152" width="135" height="26" rx="13" fill="#1e1b4b" stroke="#6d28d9" stroke-width="1"/>
+    <text x="379" y="169" text-anchor="middle">Next.js &amp; TypeScript</text>
+
+    <rect x="459" y="152" width="130" height="26" rx="13" fill="#1e1b4b" stroke="#6d28d9" stroke-width="1"/>
+    <text x="524" y="169" text-anchor="middle">POS &amp; Inventory</text>
+
+    <rect x="601" y="152" width="124" height="26" rx="13" fill="#1e1b4b" stroke="#6d28d9" stroke-width="1"/>
+    <text x="663" y="169" text-anchor="middle">Desktop Apps</text>
+  </g>
+</svg>

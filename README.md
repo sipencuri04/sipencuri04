@@ -1,82 +1,87 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:38bdf8&height=180&section=header&text=Agung&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Web%20%26%20Desktop%20Systems&descAlignY=60&descSize=16" width="100%" />
-</div>
-
-<div align="center">
-  <a href="https://github.com/sipencuri04">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+POS%2C+Inventory+%26+Management+Systems;PHP+%E2%80%A2+Laravel+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Clean+Code+%26+Practical+Business+Solutions" alt="Typing SVG" />
-  </a>
+  <img src="./assets/banner.svg" alt="Agung - Full-Stack Developer" width="100%" />
 </div>
 
 <br/>
 
 <div align="center">
-  <a href="https://github.com/sipencuri04">
-    <img src="https://img.shields.io/badge/GitHub-sipencuri04-0f172a?style=for-the-badge&logo=github&logoColor=38bdf8" />
+  <a href="https://github.com/sipencuri04?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-Repositories-7c3aed?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=sipencuri04&label=Profile%20Views&color=0f172a&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Focus-Web_%26_Desktop_Systems-1e1b4b?style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=sipencuri04&label=Profile%20Views&color=4c1d95&style=for-the-badge" alt="Profile Views" />
 </div>
 
 ---
 
-### ⚡ Tech Stack
+### ✦ About Me
+
+I'm **Agung**, a **Full-Stack Developer** focused on building practical, production-ready business systems—from **Point of Sale (POS)**, **Inventory & Warehouse**, and **Cafe/Retail platforms** to **Administration & Financial Management** applications.
+
+I enjoy turning complex operational workflows into clean, reliable web and desktop software.
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages & Frameworks**  
+<img src="https://skillicons.dev/icons?i=php,laravel,ts,js,nextjs,react,tailwind,mysql&theme=dark" />
+
+**IDEs & Developer Tools**  
+<img src="https://skillicons.dev/icons?i=vscode,git,github,nodejs,postman&theme=dark" />
+
+**Technical Foundations**  
+`REST APIs` • `Relational Database Design` • `POS & Inventory Architecture` • `PDF/Report Generation` • `Role-Based Access Control`
+
+---
+
+### 📁 Featured Projects
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,ts,js,nextjs,react,tailwind,mysql,git,vscode&theme=dark" />
+  <table>
+    <tr>
+      <td width="50%" align="center">
+        <a href="https://github.com/sipencuri04/MapleCafe">
+          <img src="./assets/card-maplecafe.svg" alt="MapleCafe" width="100%" />
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <a href="https://github.com/sipencuri04/grosir-pos-inventory">
+          <img src="./assets/card-grosir.svg" alt="Grosir POS & Inventory" width="100%" />
+        </a>
+      </td>
+    </tr>
+  </table>
 </div>
 
----
+<details>
+  <summary>▸ ✦ <b>MapleCafe</b> — Features &amp; technical highlights</summary>
+  <ul>
+    <li>Modern cafe ordering, menu &amp; category management built with Next.js &amp; TypeScript.</li>
+    <li>Admin dashboard with expense tracking, recipe/COGS calculator, and financial reports.</li>
+  </ul>
+</details>
 
-### 🚀 Featured Portfolio
+<details>
+  <summary>▸ ✦ <b>Grosir POS &amp; Inventory</b> — Features &amp; technical highlights</summary>
+  <ul>
+    <li>Wholesale Point of Sale supporting multi-tier pricing and fast checkout.</li>
+    <li>Real-time stock tracking, supplier management, and sales reporting.</li>
+  </ul>
+</details>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>☕ F&B & Retail POS</h4>
-      <ul>
-        <li><a href="https://github.com/sipencuri04/MapleCafe"><b>MapleCafe</b></a> — Modern cafe ordering & management (Next.js / TS)</li>
-        <li><a href="https://github.com/sipencuri04/SetiaCafe"><b>SetiaCafe</b></a> — Cafe & F&B point-of-sale system</li>
-        <li><a href="https://github.com/sipencuri04/grosir-pos-inventory"><b>Grosir POS & Inventory</b></a> — Wholesale POS & stock control</li>
-        <li><a href="https://github.com/sipencuri04/offline-cashier-desktop"><b>Offline Cashier Desktop</b></a> — Desktop cashier for offline retail</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🏢 Business & Operations</h4>
-      <ul>
-        <li><a href="https://github.com/sipencuri04/akp-beton-management"><b>AKP Beton Management</b></a> — Concrete business operations system</li>
-        <li><a href="https://github.com/sipencuri04/barber-studio-management"><b>Barber Studio Management</b></a> — Booking & studio cashier system</li>
-        <li><a href="https://github.com/sipencuri04/kaliurang-jeep-adventure"><b>Kaliurang Jeep Adventure</b></a> — Tour & adventure booking platform</li>
-        <li><a href="https://github.com/sipencuri04/SISTEM-INVENTORY"><b>Sistem Inventory</b></a> — Multi-outlet inventory & loss/breakage</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h4>📑 Administration & Finance</h4>
-      <ul>
-        <li><a href="https://github.com/sipencuri04/sidm-system"><b>SIDM System</b></a> — Integrated data & management information system</li>
-        <li><a href="https://github.com/sipencuri04/SISTEM-INVOICE"><b>Sistem Invoice</b></a> — Automated invoicing & PDF billing system</li>
-        <li><a href="https://github.com/sipencuri04/Sistem-Manajemen-Surat"><b>Sistem Manajemen Surat</b></a> — Digital letter & archiving administration</li>
-        <li><a href="https://github.com/sipencuri04/Sistem-Absensi-Rapat"><b>Sistem Absensi Rapat</b></a> — Meeting attendance tracking & reporting</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<details>
+  <summary>▸ ✦ <b>All 12 Portfolio Repositories</b> — Browse by category</summary>
+  <ul>
+    <li><b>F&amp;B &amp; Retail:</b> <a href="https://github.com/sipencuri04/MapleCafe">MapleCafe</a> • <a href="https://github.com/sipencuri04/SetiaCafe">SetiaCafe</a> • <a href="https://github.com/sipencuri04/grosir-pos-inventory">grosir-pos-inventory</a> • <a href="https://github.com/sipencuri04/offline-cashier-desktop">offline-cashier-desktop</a></li>
+    <li><b>Business &amp; Operations:</b> <a href="https://github.com/sipencuri04/akp-beton-management">akp-beton-management</a> • <a href="https://github.com/sipencuri04/barber-studio-management">barber-studio-management</a> • <a href="https://github.com/sipencuri04/kaliurang-jeep-adventure">kaliurang-jeep-adventure</a> • <a href="https://github.com/sipencuri04/SISTEM-INVENTORY">SISTEM-INVENTORY</a></li>
+    <li><b>Administration &amp; Finance:</b> <a href="https://github.com/sipencuri04/sidm-system">sidm-system</a> • <a href="https://github.com/sipencuri04/SISTEM-INVOICE">SISTEM-INVOICE</a> • <a href="https://github.com/sipencuri04/Sistem-Manajemen-Surat">Sistem-Manajemen-Surat</a> • <a href="https://github.com/sipencuri04/Sistem-Absensi-Rapat">Sistem-Absensi-Rapat</a></li>
+  </ul>
+</details>
 
 ---
 
 ### 📊 GitHub Analytics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sipencuri04&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sipencuri04&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" height="165" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=sipencuri04&theme=tokyonight&hide_border=true&background=0f172a" />
-</div>
-
-<br/>
 
 <div align="center">
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" />
@@ -85,9 +90,6 @@
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sipencuri04&theme=tokyo-night&hide_border=true&bg_color=0f172a" width="100%" />
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:1e293b,100:0f172a&height=100&section=footer" width="100%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sipencuri04&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d0b1a" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sipencuri04&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0b1a" height="160" />
 </div>
