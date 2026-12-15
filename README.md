@@ -146,15 +146,8 @@
 
 ---
 
-### 🌃 Workspace & Analytics
+### 🌃 Workspace
 
 <div align="center">
   <img src="./assets/coding-penthouse.svg" alt="Coding at 50th Floor Apartment with Citylights" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sipencuri04&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d0b1a" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sipencuri04&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0b1a" height="160" />
 </div>
