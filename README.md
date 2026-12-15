@@ -76,6 +76,18 @@
   <img src="https://streak-stats.demolab.com?user=sipencuri04&theme=tokyonight&hide_border=true&background=0f172a" />
 </div>
 
+<br/>
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sipencuri04&theme=tokyo-night&hide_border=true&bg_color=0f172a" width="100%" />
+</div>
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:1e293b,100:0f172a&height=100&section=footer" width="100%" />
 </div>
