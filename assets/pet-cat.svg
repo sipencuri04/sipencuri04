@@ -1,0 +1,195 @@
+<svg width="860" height="220" viewBox="0 0 860 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="860" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d0b1a"/>
+      <stop offset="50%" stop-color="#171130"/>
+      <stop offset="100%" stop-color="#221642"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="catBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="screenGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes blink {
+      0%, 44%, 48%, 94%, 100% { transform: scaleY(1); }
+      46%, 96% { transform: scaleY(0.1); }
+    }
+    @keyframes tailWag {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(14deg); }
+    }
+    @keyframes earTwitch {
+      0%, 82%, 100% { transform: rotate(0deg); }
+      86% { transform: rotate(-10deg); }
+      90% { transform: rotate(4deg); }
+    }
+    @keyframes pulseStar {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes heartFloat {
+      0% { transform: translateY(4px) scale(0.8); opacity: 0; }
+      35% { opacity: 0.95; }
+      100% { transform: translateY(-16px) scale(1.05); opacity: 0; }
+    }
+    .cat-head {
+      animation: floatSlow 3.4s ease-in-out infinite;
+    }
+    .eye-l, .eye-r {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: blink 5s infinite;
+    }
+    .tail {
+      transform-box: fill-box;
+      transform-origin: 10% 85%;
+      animation: tailWag 2.6s ease-in-out infinite;
+    }
+    .ear-r {
+      transform-box: fill-box;
+      transform-origin: bottom center;
+      animation: earTwitch 4.5s ease-in-out infinite;
+    }
+    .star1 { animation: pulseStar 2.8s ease-in-out infinite; }
+    .star2 { animation: pulseStar 3.6s ease-in-out infinite 0.8s; }
+    .star3 { animation: pulseStar 2.2s ease-in-out infinite 1.4s; }
+    .heart {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: heartFloat 3.2s ease-in-out infinite;
+    }
+  </style>
+
+  <!-- Card Frame -->
+  <rect width="860" height="220" rx="16" fill="url(#pbg)" stroke="#3b2768" stroke-width="1.5"/>
+
+  <!-- Soft Ambient Glow -->
+  <circle cx="430" cy="125" r="140" fill="url(#lampGlow)"/>
+
+  <!-- Window / Night Sky Stars -->
+  <circle cx="95" cy="48" r="1.8" fill="#e9d5ff" class="star1"/>
+  <circle cx="170" cy="34" r="1.4" fill="#38bdf8" class="star2"/>
+  <circle cx="245" cy="65" r="1.5" fill="#c084fc" class="star3"/>
+  <circle cx="620" cy="42" r="1.6" fill="#e9d5ff" class="star2"/>
+  <circle cx="710" cy="68" r="1.4" fill="#38bdf8" class="star1"/>
+  <circle cx="790" cy="45" r="1.8" fill="#c084fc" class="star3"/>
+
+  <!-- Crescent Moon -->
+  <circle cx="775" cy="54" r="18" fill="#e9d5ff" opacity="0.88"/>
+  <circle cx="783" cy="49" r="15" fill="#1b1438"/>
+
+  <!-- Top-left Tag -->
+  <rect x="24" y="22" width="142" height="24" rx="12" fill="#231847" stroke="#6d28d9" stroke-width="1"/>
+  <circle cx="38" cy="34" r="4" fill="#38bdf8"/>
+  <text x="49" y="38" fill="#ddd6fe" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">COMPANION • CAT</text>
+
+  <!-- Desk Surface -->
+  <rect x="110" y="172" width="640" height="10" rx="5" fill="#2e1d59" stroke="#4c1d95" stroke-width="1"/>
+
+  <!-- Cozy Cushion / Bed under the Cat -->
+  <ellipse cx="385" cy="166" rx="76" ry="14" fill="#4c1d95" stroke="#7c3aed" stroke-width="1.5"/>
+  <ellipse cx="385" cy="164" rx="60" ry="8" fill="#6d28d9" opacity="0.7"/>
+
+  <!-- Cute Cat -->
+  <g>
+    <!-- Animated Tail -->
+    <path class="tail" d="M332 154 C298 152, 286 122, 304 106 C312 99, 322 106, 316 116 C308 128, 316 142, 336 144" stroke="#e2e8f0" stroke-width="12" stroke-linecap="round" fill="none"/>
+
+    <!-- Cat Torso -->
+    <ellipse cx="385" cy="144" rx="42" ry="26" fill="url(#catBody)"/>
+    <!-- Purple Collar & Bell -->
+    <path d="M356 124 Q385 134 414 124" stroke="#7c3aed" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <circle cx="385" cy="131" r="4.5" fill="#38bdf8"/>
+
+    <!-- Cat Paws -->
+    <ellipse cx="362" cy="162" rx="11" ry="6.5" fill="#f8fafc"/>
+    <ellipse cx="408" cy="162" rx="11" ry="6.5" fill="#f8fafc"/>
+
+    <!-- Cat Head (bobbing gently) -->
+    <g class="cat-head">
+      <!-- Left Ear -->
+      <polygon points="348,96 340,62 372,82" fill="#f8fafc"/>
+      <polygon points="350,91 345,69 366,83" fill="#c084fc"/>
+
+      <!-- Right Ear (twitching) -->
+      <g class="ear-r">
+        <polygon points="422,96 430,62 398,82" fill="#f8fafc"/>
+        <polygon points="420,91 425,69 404,83" fill="#c084fc"/>
+      </g>
+
+      <!-- Head Shape -->
+      <ellipse cx="385" cy="102" rx="38" ry="30" fill="#f8fafc"/>
+
+      <!-- Forehead Stripes (subtle lavender) -->
+      <rect x="382" y="75" width="6" height="9" rx="3" fill="#c084fc" opacity="0.7"/>
+      <rect x="372" y="77" width="4" height="7" rx="2" fill="#c084fc" opacity="0.5"/>
+      <rect x="394" y="77" width="4" height="7" rx="2" fill="#c084fc" opacity="0.5"/>
+
+      <!-- Cute Eyes (blinking) -->
+      <g class="eye-l">
+        <ellipse cx="368" cy="102" rx="5.2" ry="6" fill="#1e1b4b"/>
+        <circle cx="366.5" cy="99.8" r="1.8" fill="#ffffff"/>
+        <circle cx="370" cy="103.5" r="1" fill="#38bdf8"/>
+      </g>
+      <g class="eye-r">
+        <ellipse cx="402" cy="102" rx="5.2" ry="6" fill="#1e1b4b"/>
+        <circle cx="400.5" cy="99.8" r="1.8" fill="#ffffff"/>
+        <circle cx="404" cy="103.5" r="1" fill="#38bdf8"/>
+      </g>
+
+      <!-- Rosy Cheeks -->
+      <ellipse cx="358" cy="110" rx="5" ry="2.8" fill="#f472b6" opacity="0.45"/>
+      <ellipse cx="412" cy="110" rx="5" ry="2.8" fill="#f472b6" opacity="0.45"/>
+
+      <!-- Nose & Smile -->
+      <polygon points="382,107 388,107 385,111" fill="#f472b6"/>
+      <path d="M379 113 Q382 116 385 112 Q388 116 391 113" stroke="#334155" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+
+      <!-- Whiskers -->
+      <line x1="340" y1="103" x2="354" y2="105" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="338" y1="110" x2="354" y2="110" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="416" y1="105" x2="430" y2="103" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="416" y1="110" x2="432" y2="110" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Floating Heart -->
+    <path class="heart" d="M432 70 C432 66, 438 66, 438 70 C438 74, 432 78, 432 78 C432 78, 426 74, 426 70 C426 66, 432 66, 432 70 Z" fill="#f472b6"/>
+  </g>
+
+  <!-- Mini Laptop Next to Cat -->
+  <g>
+    <rect x="485" y="120" width="84" height="48" rx="6" fill="#1e1b4b" stroke="#6d28d9" stroke-width="1.5"/>
+    <rect x="491" y="126" width="72" height="36" rx="3" fill="#0f172a"/>
+    <!-- Code lines on screen -->
+    <rect x="497" y="133" width="28" height="3.5" rx="1.5" fill="url(#screenGlow)"/>
+    <rect x="497" y="140" width="46" height="3.5" rx="1.5" fill="#c084fc" opacity="0.8"/>
+    <rect x="503" y="147" width="36" height="3.5" rx="1.5" fill="#38bdf8" opacity="0.7"/>
+    <rect x="497" y="154" width="22" height="3.5" rx="1.5" fill="#a78bfa" opacity="0.7"/>
+    <!-- Laptop Base -->
+    <path d="M477 168 L577 168 L571 172 L483 172 Z" fill="#4c1d95"/>
+  </g>
+
+  <!-- Coffee Mug -->
+  <g>
+    <rect x="605" y="146" width="22" height="24" rx="4" fill="#2e1d59" stroke="#a855f7" stroke-width="1.2"/>
+    <path d="M627 151 H632 C634 151 635 153 635 156 C635 159 634 161 632 161 H627" stroke="#a855f7" stroke-width="1.5" fill="none"/>
+    <path d="M612 141 Q614 136 612 133 M619 141 Q621 136 619 133" stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Status Caption -->
+  <text x="430" y="202" text-anchor="middle" fill="#a78bfa" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1">PURRING &amp; CODING • STAYING CURIOUS</text>
+</svg>

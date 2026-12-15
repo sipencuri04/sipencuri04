@@ -155,10 +155,10 @@ I enjoy turning complex operational workflows into clean, reliable web and deskt
 
 ---
 
-### 📊 GitHub Analytics
+### 🐾 Coding Companion & Analytics
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" />
+  <img src="./assets/pet-cat.svg" alt="Coding Companion Cat" width="100%" />
 </div>
 
 <br/>
