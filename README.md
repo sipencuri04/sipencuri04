@@ -41,13 +41,13 @@ I enjoy turning complex operational workflows into clean, reliable web and deskt
   <table>
     <tr>
       <td width="50%" align="center">
-        <a href="https://github.com/sipencuri04/MapleCafe">
-          <img src="./assets/card-maplecafe.svg" alt="MapleCafe" width="100%" />
+        <a href="https://github.com/sipencuri04/SISTEM-INVENTORY">
+          <img src="./assets/card-inventory-hotel.svg" alt="Sistem Inventory Hotel" width="100%" />
         </a>
       </td>
       <td width="50%" align="center">
-        <a href="https://github.com/sipencuri04/grosir-pos-inventory">
-          <img src="./assets/card-grosir.svg" alt="Grosir POS & Inventory" width="100%" />
+        <a href="https://github.com/sipencuri04/sidm-system">
+          <img src="./assets/card-aset.svg" alt="Sistem Manajemen Aset" width="100%" />
         </a>
       </td>
     </tr>
@@ -55,18 +55,18 @@ I enjoy turning complex operational workflows into clean, reliable web and deskt
 </div>
 
 <details>
-  <summary>▸ ✦ <b>MapleCafe</b> — Features &amp; technical highlights</summary>
+  <summary>▸ ✦ <b>Sistem Inventory Hotel</b> — Features &amp; technical highlights</summary>
   <ul>
-    <li>Modern cafe ordering, menu &amp; category management built with Next.js &amp; TypeScript.</li>
-    <li>Admin dashboard with expense tracking, recipe/COGS calculator, and financial reports.</li>
+    <li><b>Multi-Outlet Stock Control:</b> Real-time inventory tracking across hotel outlets, departments, and storage locations.</li>
+    <li><b>Borrowing, Return &amp; Loss/Breakage:</b> Complete transaction history, item condition monitoring, and automated PDF/Excel reporting for General Managers.</li>
   </ul>
 </details>
 
 <details>
-  <summary>▸ ✦ <b>Grosir POS &amp; Inventory</b> — Features &amp; technical highlights</summary>
+  <summary>▸ ✦ <b>Sistem Manajemen Aset (SIDM)</b> — Features &amp; technical highlights</summary>
   <ul>
-    <li>Wholesale Point of Sale supporting multi-tier pricing and fast checkout.</li>
-    <li>Real-time stock tracking, supplier management, and sales reporting.</li>
+    <li><b>Asset Lifecycle Management:</b> Centralized registration, categorization, and location assignment for organizational assets.</li>
+    <li><b>Audit Trail &amp; Maintenance:</b> Role-based access control, activity logging, and real-time asset status visibility.</li>
   </ul>
 </details>
 
