@@ -55,29 +55,103 @@ I enjoy turning complex operational workflows into clean, reliable web and deskt
 </div>
 
 <details>
-  <summary>▸ ✦ <b>Sistem Inventory Hotel</b> — Features &amp; technical highlights</summary>
-  <ul>
-    <li><b>Multi-Outlet Stock Control:</b> Real-time inventory tracking across hotel outlets, departments, and storage locations.</li>
-    <li><b>Borrowing, Return &amp; Loss/Breakage:</b> Complete transaction history, item condition monitoring, and automated PDF/Excel reporting for General Managers.</li>
-  </ul>
+  <summary>✦ <b>Sistem Inventory Hotel</b> — Key features &amp; architecture</summary>
+  <br/>
+  <table>
+    <tr>
+      <td><b>Multi-Outlet Stock Control</b></td>
+      <td>Real-time inventory tracking across hotel outlets, departments, and storage locations.</td>
+    </tr>
+    <tr>
+      <td><b>Borrowing &amp; Loss/Breakage</b></td>
+      <td>Complete transaction history, item condition monitoring, and automated PDF/Excel reporting for General Managers.</td>
+    </tr>
+  </table>
 </details>
 
 <details>
-  <summary>▸ ✦ <b>Sistem Manajemen Aset (SIDM)</b> — Features &amp; technical highlights</summary>
-  <ul>
-    <li><b>Asset Lifecycle Management:</b> Centralized registration, categorization, and location assignment for organizational assets.</li>
-    <li><b>Audit Trail &amp; Maintenance:</b> Role-based access control, activity logging, and real-time asset status visibility.</li>
-  </ul>
+  <summary>✦ <b>Sistem Manajemen Aset (SIDM)</b> — Key features &amp; architecture</summary>
+  <br/>
+  <table>
+    <tr>
+      <td><b>Asset Lifecycle Management</b></td>
+      <td>Centralized registration, categorization, and location assignment for organizational assets.</td>
+    </tr>
+    <tr>
+      <td><b>Audit Trail &amp; Maintenance</b></td>
+      <td>Role-based access control, activity logging, and real-time asset status visibility.</td>
+    </tr>
+  </table>
 </details>
 
-<details>
-  <summary>▸ ✦ <b>All 12 Portfolio Repositories</b> — Browse by category</summary>
-  <ul>
-    <li><b>F&amp;B &amp; Retail:</b> <a href="https://github.com/sipencuri04/MapleCafe">MapleCafe</a> • <a href="https://github.com/sipencuri04/SetiaCafe">SetiaCafe</a> • <a href="https://github.com/sipencuri04/grosir-pos-inventory">grosir-pos-inventory</a> • <a href="https://github.com/sipencuri04/offline-cashier-desktop">offline-cashier-desktop</a></li>
-    <li><b>Business &amp; Operations:</b> <a href="https://github.com/sipencuri04/akp-beton-management">akp-beton-management</a> • <a href="https://github.com/sipencuri04/barber-studio-management">barber-studio-management</a> • <a href="https://github.com/sipencuri04/kaliurang-jeep-adventure">kaliurang-jeep-adventure</a> • <a href="https://github.com/sipencuri04/SISTEM-INVENTORY">SISTEM-INVENTORY</a></li>
-    <li><b>Administration &amp; Finance:</b> <a href="https://github.com/sipencuri04/sidm-system">sidm-system</a> • <a href="https://github.com/sipencuri04/SISTEM-INVOICE">SISTEM-INVOICE</a> • <a href="https://github.com/sipencuri04/Sistem-Manajemen-Surat">Sistem-Manajemen-Surat</a> • <a href="https://github.com/sipencuri04/Sistem-Absensi-Rapat">Sistem-Absensi-Rapat</a></li>
-  </ul>
-</details>
+---
+
+### 🗂️ More Portfolio Projects
+
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" align="center">
+        <a href="https://github.com/sipencuri04/MapleCafe">
+          <img src="./assets/mini-maplecafe.svg" alt="MapleCafe" width="100%" />
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <a href="https://github.com/sipencuri04/SetiaCafe">
+          <img src="./assets/mini-setiacafe.svg" alt="SetiaCafe" width="100%" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <a href="https://github.com/sipencuri04/grosir-pos-inventory">
+          <img src="./assets/mini-grosir.svg" alt="Grosir POS & Inventory" width="100%" />
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <a href="https://github.com/sipencuri04/offline-cashier-desktop">
+          <img src="./assets/mini-cashier.svg" alt="Offline Cashier Desktop" width="100%" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <a href="https://github.com/sipencuri04/akp-beton-management">
+          <img src="./assets/mini-akp.svg" alt="AKP Beton Management" width="100%" />
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <a href="https://github.com/sipencuri04/barber-studio-management">
+          <img src="./assets/mini-barber.svg" alt="Barber Studio Management" width="100%" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <a href="https://github.com/sipencuri04/kaliurang-jeep-adventure">
+          <img src="./assets/mini-jeep.svg" alt="Kaliurang Jeep Adventure" width="100%" />
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <a href="https://github.com/sipencuri04/SISTEM-INVOICE">
+          <img src="./assets/mini-invoice.svg" alt="Sistem Invoice" width="100%" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <a href="https://github.com/sipencuri04/Sistem-Manajemen-Surat">
+          <img src="./assets/mini-surat.svg" alt="Sistem Manajemen Surat" width="100%" />
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <a href="https://github.com/sipencuri04/Sistem-Absensi-Rapat">
+          <img src="./assets/mini-absensi.svg" alt="Sistem Absensi Rapat" width="100%" />
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
