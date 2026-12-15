@@ -14,24 +14,15 @@
 
 ---
 
-### ✦ About Me
+<div align="center">
+  <img src="./assets/about-card.svg" alt="About Me" width="100%" />
+</div>
 
-I'm **Agung**, a **Full-Stack Developer** focused on building practical, production-ready business systems—from **Point of Sale (POS)**, **Inventory & Warehouse**, and **Cafe/Retail platforms** to **Administration & Financial Management** applications.
+<br/>
 
-I enjoy turning complex operational workflows into clean, reliable web and desktop software.
-
----
-
-### 🛠️ Tech Stack
-
-**Languages & Frameworks**  
-<img src="https://skillicons.dev/icons?i=php,laravel,ts,js,nextjs,react,tailwind,mysql&theme=dark" />
-
-**IDEs & Developer Tools**  
-<img src="https://skillicons.dev/icons?i=vscode,git,github,nodejs,postman&theme=dark" />
-
-**Technical Foundations**  
-`REST APIs` • `Relational Database Design` • `POS & Inventory Architecture` • `PDF/Report Generation` • `Role-Based Access Control`
+<div align="center">
+  <img src="./assets/tech-stack.svg" alt="Tech Stack" width="100%" />
+</div>
 
 ---
 
