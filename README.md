@@ -146,10 +146,10 @@
 
 ---
 
-### 🐾 Coding Companion & Analytics
+### 🌃 Workspace & Analytics
 
 <div align="center">
-  <img src="./assets/pet-cat.svg" alt="Coding Companion Cat" width="100%" />
+  <img src="./assets/coding-penthouse.svg" alt="Coding at 50th Floor Apartment with Citylights" width="100%" />
 </div>
 
 <br/>

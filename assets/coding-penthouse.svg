@@ -1,0 +1,290 @@
+<svg width="860" height="270" viewBox="0 0 860 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyBg" x1="0" y1="0" x2="0" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070512"/>
+      <stop offset="55%" stop-color="#140f2e"/>
+      <stop offset="100%" stop-color="#25164a"/>
+    </linearGradient>
+    <linearGradient id="roomWall" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#110d24"/>
+      <stop offset="100%" stop-color="#1a1336"/>
+    </linearGradient>
+    <radialGradient id="monitorGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cityHaze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.22"/>
+    </linearGradient>
+    <clipPath id="windowClip">
+      <rect x="28" y="18" width="804" height="214" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes beacon {
+      0%, 45%, 100% { opacity: 0.2; }
+      20%, 25% { opacity: 1; }
+    }
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes steamRise {
+      0% { transform: translateY(2px); opacity: 0; }
+      40% { opacity: 0.75; }
+      100% { transform: translateY(-10px); opacity: 0; }
+    }
+    @keyframes headBob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(1.5px); }
+    }
+    @keyframes trafficMove {
+      0% { transform: translateX(-30px); opacity: 0; }
+      20% { opacity: 0.85; }
+      80% { opacity: 0.85; }
+      100% { transform: translateX(90px); opacity: 0; }
+    }
+    .tw1 { animation: twinkle 3.1s ease-in-out infinite; }
+    .tw2 { animation: twinkle 2.4s ease-in-out infinite 0.9s; }
+    .tw3 { animation: twinkle 3.8s ease-in-out infinite 1.6s; }
+    .beacon1 { animation: beacon 2.6s infinite; }
+    .beacon2 { animation: beacon 3.2s infinite 1.1s; }
+    .cursor { animation: cursorBlink 1.1s infinite; }
+    .steam { animation: steamRise 2.8s ease-in-out infinite; }
+    .head { animation: headBob 2.2s ease-in-out infinite; }
+    .traffic1 { animation: trafficMove 5.5s linear infinite; }
+    .traffic2 { animation: trafficMove 7s linear infinite 2.2s; }
+  </style>
+
+  <!-- Outer Card Frame -->
+  <rect width="860" height="270" rx="16" fill="#0d0b1a" stroke="#3b2768" stroke-width="1.5"/>
+
+  <!-- Panoramic Floor-to-Ceiling Window View -->
+  <g clip-path="url(#windowClip)">
+    <rect x="28" y="18" width="804" height="214" fill="url(#skyBg)"/>
+
+    <!-- Stars -->
+    <circle cx="110" cy="46" r="1.3" fill="#e9d5ff" class="tw1"/>
+    <circle cx="215" cy="36" r="1.1" fill="#38bdf8" class="tw2"/>
+    <circle cx="340" cy="52" r="1.5" fill="#e9d5ff" class="tw3"/>
+    <circle cx="485" cy="38" r="1.2" fill="#c084fc" class="tw1"/>
+    <circle cx="615" cy="48" r="1.4" fill="#38bdf8" class="tw2"/>
+    <circle cx="710" cy="34" r="1.2" fill="#e9d5ff" class="tw3"/>
+
+    <!-- Crescent Moon -->
+    <circle cx="765" cy="56" r="18" fill="#e9d5ff" opacity="0.88"/>
+    <circle cx="773" cy="51" r="15" fill="#100c24"/>
+
+    <!-- City Horizon Ambient Haze -->
+    <rect x="28" y="120" width="804" height="112" fill="url(#cityHaze)"/>
+
+    <!-- Far Skyline Silhouettes (50th Floor High-Rise View) -->
+    <path d="M28 232 V135 H62 V112 H96 V148 H128 V96 H166 V138 H198 V105 H240 V152 H275 V118 H318 V142 H358 V88 H402 V130 H442 V102 H486 V140 H528 V92 H572 V128 H610 V106 H654 V144 H692 V84 H736 V132 H772 V110 H810 V142 H832 V232 Z" fill="#0d0a1f"/>
+
+    <!-- Midground Skyscrapers -->
+    <rect x="46" y="142" width="38" height="90" fill="#130e2b"/>
+    <rect x="140" y="114" width="44" height="118" fill="#161032"/>
+    <rect x="372" y="102" width="48" height="130" fill="#161032"/>
+    <rect x="498" y="110" width="46" height="122" fill="#130e2b"/>
+    <rect x="578" y="96" width="52" height="136" fill="#181238"/>
+    <rect x="652" y="122" width="42" height="110" fill="#130e2b"/>
+    <rect x="706" y="92" width="54" height="140" fill="#181238"/>
+    <rect x="774" y="124" width="46" height="108" fill="#15102e"/>
+
+    <!-- Rooftop Spires & Blinking Aviation Beacons -->
+    <line x1="396" y1="102" x2="396" y2="82" stroke="#4c1d95" stroke-width="1.5"/>
+    <circle cx="396" cy="81" r="2.2" fill="#f43f5e" class="beacon1"/>
+
+    <line x1="604" y1="96" x2="604" y2="74" stroke="#4c1d95" stroke-width="1.5"/>
+    <circle cx="604" cy="73" r="2.4" fill="#f43f5e" class="beacon2"/>
+
+    <line x1="733" y1="92" x2="733" y2="68" stroke="#4c1d95" stroke-width="1.5"/>
+    <circle cx="733" cy="67" r="2.4" fill="#38bdf8" class="beacon1"/>
+
+    <!-- Glowing Citylights (Windows across buildings) -->
+    <!-- Building 1 (left) -->
+    <g fill="#fde68a" opacity="0.8">
+      <rect x="54" y="150" width="5" height="3" rx="1"/>
+      <rect x="65" y="150" width="5" height="3" rx="1"/>
+      <rect x="54" y="160" width="5" height="3" rx="1" fill="#38bdf8"/>
+      <rect x="74" y="168" width="5" height="3" rx="1"/>
+      <rect x="62" y="178" width="6" height="3" rx="1" fill="#e879f9"/>
+    </g>
+
+    <!-- Building 2 -->
+    <g fill="#38bdf8" opacity="0.85">
+      <rect x="148" y="124" width="6" height="3" rx="1" fill="#fde68a"/>
+      <rect x="160" y="124" width="6" height="3" rx="1"/>
+      <rect x="172" y="132" width="6" height="3" rx="1" fill="#fde68a"/>
+      <rect x="148" y="142" width="6" height="3" rx="1" class="tw1"/>
+      <rect x="164" y="152" width="6" height="3" rx="1" fill="#e879f9"/>
+      <rect x="150" y="164" width="6" height="3" rx="1" fill="#fde68a"/>
+    </g>
+
+    <!-- Building 3 (center-left) -->
+    <g fill="#fde68a" opacity="0.85">
+      <rect x="382" y="112" width="6" height="3" rx="1"/>
+      <rect x="394" y="112" width="6" height="3" rx="1" fill="#38bdf8"/>
+      <rect x="406" y="120" width="6" height="3" rx="1"/>
+      <rect x="382" y="130" width="6" height="3" rx="1" fill="#e879f9" class="tw2"/>
+      <rect x="396" y="140" width="8" height="3" rx="1"/>
+      <rect x="384" y="152" width="6" height="3" rx="1" fill="#38bdf8"/>
+      <rect x="404" y="162" width="6" height="3" rx="1"/>
+    </g>
+
+    <!-- Building 4 (right skyscrapers - bright citylight view) -->
+    <g opacity="0.9">
+      <rect x="506" y="120" width="6" height="3" rx="1" fill="#fde68a"/>
+      <rect x="518" y="120" width="6" height="3" rx="1" fill="#38bdf8"/>
+      <rect x="530" y="128" width="6" height="3" rx="1" fill="#fde68a"/>
+      <rect x="510" y="138" width="8" height="3" rx="1" fill="#e879f9"/>
+      <rect x="524" y="148" width="6" height="3" rx="1" fill="#38bdf8" class="tw3"/>
+      <rect x="508" y="160" width="6" height="3" rx="1" fill="#fde68a"/>
+      <rect x="522" y="172" width="8" height="3" rx="1" fill="#fde68a"/>
+
+      <rect x="588" y="106" width="7" height="3" rx="1" fill="#38bdf8"/>
+      <rect x="602" y="106" width="7" height="3" rx="1" fill="#fde68a"/>
+      <rect x="615" y="115" width="6" height="3" rx="1" fill="#fde68a"/>
+      <rect x="588" y="124" width="10" height="3" rx="1" fill="#e879f9" class="tw1"/>
+      <rect x="604" y="134" width="7" height="3" rx="1" fill="#38bdf8"/>
+      <rect x="590" y="146" width="7" height="3" rx="1" fill="#fde68a"/>
+      <rect x="610" y="156" width="8" height="3" rx="1" fill="#fde68a"/>
+      <rect x="592" y="168" width="8" height="3" rx="1" fill="#38bdf8"/>
+      <rect x="606" y="180" width="7" height="3" rx="1" fill="#e879f9"/>
+
+      <rect x="660" y="132" width="6" height="3" rx="1" fill="#fde68a"/>
+      <rect x="674" y="140" width="6" height="3" rx="1" fill="#38bdf8"/>
+      <rect x="662" y="152" width="6" height="3" rx="1" fill="#fde68a" class="tw2"/>
+      <rect x="676" y="164" width="6" height="3" rx="1" fill="#e879f9"/>
+
+      <rect x="716" y="102" width="8" height="3.5" rx="1" fill="#fde68a"/>
+      <rect x="732" y="102" width="8" height="3.5" rx="1" fill="#38bdf8"/>
+      <rect x="744" y="112" width="6" height="3.5" rx="1" fill="#fde68a"/>
+      <rect x="718" y="122" width="6" height="3.5" rx="1" fill="#e879f9"/>
+      <rect x="730" y="132" width="10" height="3.5" rx="1" fill="#fde68a" class="tw1"/>
+      <rect x="716" y="144" width="7" height="3.5" rx="1" fill="#38bdf8"/>
+      <rect x="736" y="154" width="7" height="3.5" rx="1" fill="#fde68a"/>
+      <rect x="720" y="166" width="8" height="3.5" rx="1" fill="#fde68a"/>
+      <rect x="740" y="176" width="6" height="3.5" rx="1" fill="#38bdf8"/>
+
+      <rect x="784" y="134" width="6" height="3" rx="1" fill="#38bdf8"/>
+      <rect x="798" y="142" width="6" height="3" rx="1" fill="#fde68a"/>
+      <rect x="786" y="154" width="6" height="3" rx="1" fill="#e879f9" class="tw3"/>
+      <rect x="800" y="166" width="6" height="3" rx="1" fill="#fde68a"/>
+    </g>
+
+    <!-- Distant Highway Light Streaks Far Below -->
+    <rect x="520" y="218" width="24" height="2" rx="1" fill="#fde68a" class="traffic1"/>
+    <rect x="640" y="222" width="18" height="2" rx="1" fill="#f43f5e" class="traffic2"/>
+
+    <!-- Window Glass Mullions (Vertical Penthouse Frames) -->
+    <rect x="275" y="18" width="4" height="214" fill="#1e163b" opacity="0.85"/>
+    <rect x="555" y="18" width="4" height="214" fill="#1e163b" opacity="0.85"/>
+
+    <!-- Left Apartment Wall / Interior Frame -->
+    <rect x="28" y="18" width="120" height="214" fill="url(#roomWall)"/>
+    <rect x="148" y="18" width="4" height="214" fill="#2e2159"/>
+
+    <!-- Framed Poster on Apartment Wall -->
+    <rect x="48" y="68" width="54" height="68" rx="4" fill="#1d153d" stroke="#4c1d95" stroke-width="1.5"/>
+    <circle cx="75" cy="96" r="12" fill="#7c3aed" opacity="0.5"/>
+    <rect x="58" y="116" width="34" height="4" rx="2" fill="#38bdf8" opacity="0.7"/>
+    <rect x="64" y="123" width="22" height="3" rx="1.5" fill="#c084fc" opacity="0.6"/>
+
+    <!-- Ambient Glows -->
+    <circle cx="315" cy="148" r="85" fill="url(#monitorGlow)"/>
+    <circle cx="195" cy="140" r="65" fill="url(#lampGlow)"/>
+
+    <!-- Apartment Floor & Desk -->
+    <rect x="28" y="206" width="804" height="26" fill="#0e0a1e"/>
+    <!-- Desk -->
+    <rect x="155" y="180" width="250" height="9" rx="4" fill="#2e1d59" stroke="#5b21b6" stroke-width="1"/>
+    <rect x="172" y="189" width="8" height="43" fill="#1e153d"/>
+    <rect x="380" y="189" width="8" height="43" fill="#1e153d"/>
+
+    <!-- Warm Purple Desk Lamp -->
+    <path d="M180 180 L180 144 L196 134" stroke="#6d28d9" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <polygon points="188,136 206,128 210,142 190,144" fill="#a855f7"/>
+    <rect x="172" y="176" width="18" height="4" rx="2" fill="#4c1d95"/>
+
+    <!-- Ultrawide / Dual Coding Monitor -->
+    <rect x="266" y="118" width="108" height="54" rx="6" fill="#1e1b4b" stroke="#7c3aed" stroke-width="1.8"/>
+    <rect x="272" y="124" width="96" height="42" rx="3" fill="#090d1a"/>
+    <rect x="315" y="172" width="10" height="8" fill="#4c1d95"/>
+    <rect x="303" y="178" width="34" height="3" rx="1.5" fill="#6d28d9"/>
+
+    <!-- Code Lines on Monitor -->
+    <rect x="278" y="130" width="32" height="3" rx="1.5" fill="#c084fc"/>
+    <rect x="278" y="137" width="54" height="3" rx="1.5" fill="#38bdf8"/>
+    <rect x="286" y="144" width="44" height="3" rx="1.5" fill="#34d399"/>
+    <rect x="286" y="151" width="30" height="3" rx="1.5" fill="#a78bfa"/>
+    <rect x="278" y="158" width="22" height="3" rx="1.5" fill="#f472b6"/>
+    <rect x="303" y="158" width="5" height="3.5" rx="0.5" fill="#38bdf8" class="cursor"/>
+
+    <!-- Coffee Mug on Desk -->
+    <rect x="386" y="164" width="14" height="16" rx="3" fill="#312061" stroke="#a855f7" stroke-width="1"/>
+    <path d="M400 168 H403 C405 168 405 174 403 174 H400" stroke="#a855f7" stroke-width="1.2" fill="none"/>
+    <path class="steam" d="M391 160 Q393 156 391 153 M396 160 Q398 156 396 153" stroke="#cbd5e1" stroke-width="1.2" stroke-linecap="round"/>
+
+    <!-- Developer (Agung) Sitting & Coding -->
+    <g>
+      <!-- Gaming / Ergonomic Chair Backrest -->
+      <rect x="200" y="128" width="14" height="58" rx="6" fill="#1e153d" stroke="#5b21b6" stroke-width="1.2"/>
+      <rect x="210" y="176" width="36" height="9" rx="4" fill="#2e1d59"/>
+      <rect x="223" y="185" width="6" height="32" fill="#4c1d95"/>
+      <rect x="210" y="216" width="32" height="5" rx="2.5" fill="#4c1d95"/>
+
+      <!-- Legs -->
+      <path d="M226 174 L256 178 L258 214" stroke="#1e293b" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+      <!-- Hoodie Torso -->
+      <path d="M214 142 C214 128, 240 128, 246 144 L244 176 L216 176 Z" fill="#6d28d9"/>
+      <!-- Arm reaching to keyboard -->
+      <path d="M236 146 L256 168 L280 176" stroke="#7c3aed" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <circle cx="282" cy="176" r="4" fill="#f1c27d"/>
+      <!-- Keyboard -->
+      <rect x="276" y="177" width="30" height="3" rx="1.5" fill="#38bdf8" opacity="0.8"/>
+
+      <!-- Head & Headphones (gentle bobbing) -->
+      <g class="head">
+        <circle cx="233" cy="112" r="15" fill="#f1c27d"/>
+        <!-- Hair -->
+        <path d="M218 111 C218 96, 246 94, 248 109 C244 103, 230 103, 222 114 Z" fill="#0f172a"/>
+        <!-- Headphones -->
+        <path d="M221 108 C221 94, 242 94, 244 108" stroke="#38bdf8" stroke-width="3" fill="none"/>
+        <rect x="218" y="106" width="7" height="11" rx="3.5" fill="#1e1b4b" stroke="#38bdf8" stroke-width="1.2"/>
+        <!-- Subtle Glasses Reflection -->
+        <rect x="242" y="109" width="6" height="4" rx="1" fill="#38bdf8" opacity="0.7"/>
+      </g>
+    </g>
+
+    <!-- Indoor Potted Plant near Window -->
+    <g>
+      <polygon points="445,206 467,206 463,230 449,230" fill="#2e1d59" stroke="#6d28d9" stroke-width="1"/>
+      <path d="M456 206 C444 190, 442 176, 452 172 C456 184, 456 196, 456 206 Z" fill="#10b981" opacity="0.85"/>
+      <path d="M456 206 C468 188, 472 174, 462 170 C458 182, 456 195, 456 206 Z" fill="#34d399" opacity="0.85"/>
+      <path d="M456 206 C455 186, 456 168, 456 164 C458 176, 458 192, 456 206 Z" fill="#059669"/>
+    </g>
+  </g>
+
+  <!-- Window Border Overlay -->
+  <rect x="28" y="18" width="804" height="214" rx="12" stroke="#4c1d95" stroke-width="1.5" fill="none"/>
+
+  <!-- Top-Left Badge: Floor 50 -->
+  <rect x="42" y="30" width="224" height="24" rx="12" fill="#171130" stroke="#6d28d9" stroke-width="1"/>
+  <circle cx="56" cy="42" r="4" fill="#38bdf8"/>
+  <text x="67" y="46" fill="#ddd6fe" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">FLOOR 50 • NIGHT CODING VIEW</text>
+
+  <!-- Bottom Caption -->
+  <text x="430" y="254" text-anchor="middle" fill="#a78bfa" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.2">LATE NIGHT DEPLOYMENTS • 50TH FLOOR SKYLINE</text>
+</svg>
